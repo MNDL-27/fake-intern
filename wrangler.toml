@@ -6,4 +6,4 @@ compatibility_flags = ["nodejs_compat"]
 [[d1_databases]]
 binding = "DB"
 database_name = "fake-intern-db"
-database_id = "REPLACE_WITH_YOUR_DATABASE_ID"
+database_id = "f86a5a47-9268-460b-aebc-06c64181546d"
