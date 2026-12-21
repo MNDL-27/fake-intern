@@ -41,5 +41,8 @@
     "prisma": "^5.22.0",
     "@cloudflare/next-on-pages": "^1.13.7",
     "wrangler": "^3.99.0"
+  },
+  "overrides": {
+    "cross-spawn": ">=7.1.0 <8.0.0"
   }
 }
